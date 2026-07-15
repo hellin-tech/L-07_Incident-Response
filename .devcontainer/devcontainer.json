@@ -1,0 +1,11 @@
+{
+  "name": "L-07 Incident Response und Runbooks",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {},
+  "postCreateCommand": "echo 'Willkommen bei L-07: Incident Response und Runbooks'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["yzhang.markdown-all-in-one"]
+    }
+  }
+}
