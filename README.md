@@ -1,6 +1,6 @@
 # L-07: Incident Response und Runbooks
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/hellin-tech/L-07_Incident-Response?quickstart=1)
 
 ## NovaTech Szenario
 
